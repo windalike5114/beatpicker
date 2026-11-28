@@ -1,0 +1,10 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.cs text eol=lf
+*.xaml text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.png binary

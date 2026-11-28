@@ -1,0 +1,27 @@
+# Generated application, installers, and isolated acceptance-test data
+/build/
+/dist/
+
+# Existing delivery bundles and extracted test material
+/beatpicker-Windows-MVP-1.0/
+/beatpicker-WAV-Test-Kit/
+/*.zip
+/README.zh-CN.md
+
+# Local Python, IDE, and operating-system files
+__pycache__/
+*.py[cod]
+.venv/
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local credentials and library indexes
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
