@@ -2,8 +2,6 @@
 
 An offline Windows app for finding the right drum one-shot. Explore a hexagonal sound map, inspect waveforms, compare eight candidates, and export the original WAV.
 
-**Windows MVP 1.0** · C# / WPF · .NET Framework 4.8 · English interface
-
 [Download Windows MVP 1.0](https://github.com/windalike5114/beatpicker/releases/tag/v1.0.0)
 
 ![beatpicker hex map with drum samples and eight comparison slots](docs/images/hex-map.png)
